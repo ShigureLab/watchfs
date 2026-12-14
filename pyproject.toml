@@ -37,7 +37,7 @@ watchfs = "watchfs.__main__:main"
 [dependency-groups]
 dev = [
   "ty>=0.0.115,<0.0.116",
-  "ruff>=0.17.6",
+  "ruff>=0.17.7",
   "pytest>=9.2.0",
   "pytest-rerunfailures>=16.7",
   "tomli>=2.5.0",
